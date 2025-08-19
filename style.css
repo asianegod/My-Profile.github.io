@@ -1,0 +1,56 @@
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: yellow;
+  padding: 5px;
+  border: 1px solid black;
+}
+
+
+.nav {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  background: #333;
+  padding: 10px;
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+.nav a:hover {
+  color: orange;
+  transition: 0.3s;
+}
+
+
+img {
+  border: 3px solid #ccc;
+  padding: 5px;
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+
+.gallery img:nth-child(odd) {
+  border-radius: 50%;
+}
